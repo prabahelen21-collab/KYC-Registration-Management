@@ -1,0 +1,95 @@
+﻿@model KycManagement.DTO.KycListDto
+
+<div class="kyc-container">
+    <div class="kyc-card">
+        <h2 class="kyc-title">Edit KYC</h2>
+
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+        @using (Html.BeginForm("Edit", "Kyc", FormMethod.Post, new { autocomplete = "off", novalidate = "novalidate" }))
+        {
+            <input type="text" name="fakeusernameremembered" style="display:none" autocomplete="off" />
+            <input type="password" name="fakepasswordremembered" style="display:none" autocomplete="new-password" />
+
+            @Html.HiddenFor(m => m.KycId)
+
+            <div class="kyc-row">
+                <label class="kyc-label">Name</label>
+                @Html.TextBoxFor(m => m.FullName, new { @class = "kyc-input", autocomplete = "new-password" })
+                @Html.ValidationMessageFor(m => m.FullName, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-row">
+                <label class="kyc-label">Father Name</label>
+                @Html.TextBoxFor(m => m.FatherName, new { @class = "kyc-input", autocomplete = "new-password" })
+                @Html.ValidationMessageFor(m => m.FatherName, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-row">
+                <label class="kyc-label">Mobile</label>
+                @Html.TextBoxFor(m => m.MobileNo, new { @class = "kyc-input", autocomplete = "new-password" })
+                @Html.ValidationMessageFor(m => m.MobileNo, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-row">
+                <label class="kyc-label">Gender</label>
+                <div class="kyc-radio">
+                    <label>@Html.RadioButtonFor(m => m.Gender, "Male") Male</label>
+                    <label>@Html.RadioButtonFor(m => m.Gender, "Female") Female</label>
+                    <label>@Html.RadioButtonFor(m => m.Gender, "Other") Other</label>
+                </div>
+                <div>@Html.ValidationMessageFor(m => m.Gender, "", new { @class = "text-danger" })</div>
+            </div>
+
+            <div class="kyc-row">
+                <label class="kyc-label">Address</label>
+                @Html.TextBoxFor(m => m.Address, new { @class = "kyc-input", autocomplete = "new-password" })
+                @Html.ValidationMessageFor(m => m.Address, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-row">
+                <label class="kyc-label">Proof Type</label>
+                @Html.DropDownListFor(m => m.ProofType,
+                    new SelectList(new[] { "Aadhar", "PAN" }, Model.ProofType),
+                    "-- Select --",
+                    new { @class = "kyc-select", id = "ProofType" })
+                @Html.ValidationMessageFor(m => m.ProofType, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-row">
+                <label class="kyc-label">Proof Number</label>
+                @Html.TextBoxFor(m => m.ProofNumber, new { @class = "kyc-input", autocomplete = "new-password", autocapitalize = "characters", id = "ProofNumber" })
+                @Html.ValidationMessageFor(m => m.ProofNumber, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-actions">
+                <button class="kyc-btn" type="submit">Save</button>
+                <a class="kyc-btn kyc-btn-secondary" href="@Url.Action("Index","Kyc")">Back</a>
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/jqueryval")
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const proofType = document.getElementById("ProofType");
+            const proofNumber = document.getElementById("ProofNumber");
+
+            if (!proofType || !proofNumber) return;
+
+            proofNumber.addEventListener("input", function () {
+                if (proofType.value === "Aadhar") {
+                    let value = this.value.replace(/\D/g, '').substring(0, 12);
+                    this.value = value.replace(/(\d{4})(?=\d)/g, "$1 ");
+                }
+                else if (proofType.value === "PAN") {
+                    this.value = this.value.toUpperCase().replace(/[^A-Z0-9]/g, '').substring(0, 10);
+                }
+            });
+        });
+    </script>
+}

@@ -1,0 +1,79 @@
+﻿@model IEnumerable<KycManagement.DTO.KycListDto>
+
+<div class="kyc-container">
+    <h2 class="kyc-title">KYC Dashboard</h2>
+
+    <div class="kyc-actions" style="justify-content:space-between;">
+        <div></div>
+        <a class="kyc-btn kyc-btn-secondary"
+           href="@Url.Action("Logout","Admin")"
+           onclick="return confirm('Are you sure you want to logout?');">
+            Logout
+        </a>
+    </div>
+
+    <table class="kyc-table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Father</th>
+                <th>Mobile</th>
+                <th>Gender</th>
+                <th>Address</th>
+                <th>Proof</th>
+                <th>Status</th>
+                <th style="width:260px;">Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var x in Model)
+            {
+                <tr>
+                    <td>@x.FullName</td>
+                    <td>@x.FatherName</td>
+                    <td>@x.MobileNo</td>
+                    <td>@x.Gender</td>
+                    <td>@x.Address</td>
+                    <td>@x.ProofType - @x.ProofNumber</td>
+
+                    <td>
+                        @if ((x.Status ?? "Pending").ToLower() == "approved")
+                        {
+                            <span class="badge badge-approved">Approved</span>
+                        }
+                        else
+                        {
+                            <span class="badge badge-pending">Pending</span>
+                        }
+                    </td>
+
+                    <!-- FIXED ACTION COLUMN -->
+                    <td style="white-space:nowrap;">
+
+                        <a class="kyc-btn"
+                           href="@Url.Action("Edit","Kyc", new { id = x.KycId })">
+                            Edit
+                        </a>
+
+                        <a class="kyc-btn kyc-btn-danger"
+                           href="@Url.Action("Delete","Kyc", new { id = x.KycId })"
+                           onclick="return confirm('Delete this record?');">
+                            Delete
+                        </a>
+
+                        @if ((x.Status ?? "Pending").ToLower() != "approved")
+                        {
+                            <a class="kyc-btn kyc-btn-secondary"
+                               href="@Url.Action("Approve","Kyc", new { id = x.KycId })">
+                                Approve
+                            </a>
+                        }
+
+                    </td>
+
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

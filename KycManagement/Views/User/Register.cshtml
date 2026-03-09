@@ -1,0 +1,54 @@
+﻿@model KycManagement.DTO.UserRegisterDto
+
+<div class="kyc-container">
+    <div class="kyc-card" style="max-width:520px;">
+        <h2 class="kyc-title">User Register</h2>
+
+        @if (ViewBag.Msg != null)
+        {
+            <div class="alert-success">@ViewBag.Msg</div>
+        }
+
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+        @using (Html.BeginForm("Register", "User", FormMethod.Post, new { autocomplete = "off", novalidate = "novalidate" }))
+        {
+            <input type="text" name="fakeusernameremembered" style="display:none" autocomplete="off" />
+            <input type="password" name="fakepasswordremembered" style="display:none" autocomplete="new-password" />
+
+            <div class="kyc-row">
+                <label class="kyc-label">Name</label>
+                @Html.TextBoxFor(m => m.FullName, new { @class = "kyc-input", autocomplete="new-password" })
+                @Html.ValidationMessageFor(m => m.FullName, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-row">
+                <label class="kyc-label">Email</label>
+                @Html.TextBoxFor(m => m.Email, new { @class = "kyc-input", autocomplete="off" })
+                @Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-row">
+                <label class="kyc-label">Password</label>
+                @Html.PasswordFor(m => m.Password, new { @class = "kyc-input", autocomplete="new-password" })
+                @Html.ValidationMessageFor(m => m.Password, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-row">
+                <label class="kyc-label">Re-enter Password</label>
+                @Html.PasswordFor(m => m.ReenterPassword, new { @class = "kyc-input", autocomplete="new-password" })
+                @Html.ValidationMessageFor(m => m.ReenterPassword, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-actions" style="justify-content:space-between;">
+                <button class="kyc-btn" type="submit">Submit</button>
+                <a class="kyc-link" href="@Url.Action("Login","User")">Login</a>
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/jqueryval")
+}

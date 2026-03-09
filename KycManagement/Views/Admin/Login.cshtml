@@ -1,0 +1,37 @@
+﻿@model KycManagement.DTO.AdminLoginDto
+
+<div class="kyc-container">
+    <div class="kyc-card" style="max-width:420px;">
+        <h2 class="kyc-title">Admin Login</h2>
+
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+        @using (Html.BeginForm("Login", "Admin", FormMethod.Post, new { autocomplete = "off", novalidate = "novalidate" }))
+        {
+            <input type="text" name="fakeusernameremembered" style="display:none" autocomplete="off" />
+            <input type="password" name="fakepasswordremembered" style="display:none" autocomplete="new-password" />
+
+            <div class="kyc-row">
+                <label class="kyc-label">Username</label>
+                @Html.TextBoxFor(m => m.Username, new { @class = "kyc-input", autocomplete = "off" })
+                @Html.ValidationMessageFor(m => m.Username, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-row">
+                <label class="kyc-label">Password</label>
+                @Html.PasswordFor(m => m.Password, new { @class = "kyc-input", autocomplete = "new-password" })
+                @Html.ValidationMessageFor(m => m.Password, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="kyc-actions">
+                <button class="kyc-btn" type="submit">Login</button>
+                <a class="kyc-link" href="@Url.Action("Register","Kyc")">Back to Register</a>
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/jqueryval")
+}

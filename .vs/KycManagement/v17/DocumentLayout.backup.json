@@ -1,0 +1,603 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\.NET\\Project\\KycManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\views\\kyc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\views\\kyc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\controllers\\adminapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\controllers\\adminapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\views\\kyc\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\views\\kyc\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\views\\kyc\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\views\\kyc\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\controllers\\kyccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\controllers\\kyccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\dto\\kyclistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\dto\\kyclistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\dto\\kyccreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\dto\\kyccreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\dal\\kycdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\dal\\kycdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\dal\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\dal\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\controllers\\kycapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\controllers\\kycapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\apiclient\\kycapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\apiclient\\kycapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\dto\\adminlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\dto\\adminlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\apiclient\\apihttpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\apiclient\\apihttpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|g:\\.net\\project\\kycmanagement\\kycmanagement\\apiclient\\adminapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\apiclient\\adminapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\filters\\useronlyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\filters\\useronlyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\dto\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\dto\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\filters\\adminonlyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\filters\\adminonlyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\filters\\nocacheattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\filters\\nocacheattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\dal\\admindal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\dal\\admindal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\dal\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\dal\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\dto\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\dto\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\content\\site-kyc.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\content\\site-kyc.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|G:\\.NET\\Project\\KycManagement\\kycmanagement\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401E2D44-7AC8-400C-B154-278ACA91D2AE}|KycManagement\\KycManagement.csproj|solutionrelative:kycmanagement\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KycCreateDto.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DTO\\KycCreateDto.cs",
+              "RelativeDocumentMoniker": "KycManagement\\DTO\\KycCreateDto.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DTO\\KycCreateDto.cs",
+              "RelativeToolTip": "KycManagement\\DTO\\KycCreateDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:15:02.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KycApiController.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\KycApiController.cs",
+              "RelativeDocumentMoniker": "KycManagement\\Controllers\\KycApiController.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\KycApiController.cs",
+              "RelativeToolTip": "KycManagement\\Controllers\\KycApiController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAYwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:21:04.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "KycManagement\\Controllers\\HomeController.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "KycManagement\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T09:08:06.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminApiController.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\AdminApiController.cs",
+              "RelativeDocumentMoniker": "KycManagement\\Controllers\\AdminApiController.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\AdminApiController.cs",
+              "RelativeToolTip": "KycManagement\\Controllers\\AdminApiController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:22:17.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserDal.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DAL\\UserDal.cs",
+              "RelativeDocumentMoniker": "KycManagement\\DAL\\UserDal.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DAL\\UserDal.cs",
+              "RelativeToolTip": "KycManagement\\DAL\\UserDal.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:24:51.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "KycDal.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DAL\\KycDal.cs",
+              "RelativeDocumentMoniker": "KycManagement\\DAL\\KycDal.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DAL\\KycDal.cs",
+              "RelativeToolTip": "KycManagement\\DAL\\KycDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:17:55.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\Kyc\\Register.cshtml",
+              "RelativeDocumentMoniker": "KycManagement\\Views\\Kyc\\Register.cshtml",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\Kyc\\Register.cshtml",
+              "RelativeToolTip": "KycManagement\\Views\\Kyc\\Register.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAmwGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T05:36:21.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\Kyc\\Edit.cshtml",
+              "RelativeDocumentMoniker": "KycManagement\\Views\\Kyc\\Edit.cshtml",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\Kyc\\Edit.cshtml",
+              "RelativeToolTip": "KycManagement\\Views\\Kyc\\Edit.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAowF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T06:12:15.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\Kyc\\Index.cshtml",
+              "RelativeDocumentMoniker": "KycManagement\\Views\\Kyc\\Index.cshtml",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\Kyc\\Index.cshtml",
+              "RelativeToolTip": "KycManagement\\Views\\Kyc\\Index.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowEsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T05:36:53.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KycListDto.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DTO\\KycListDto.cs",
+              "RelativeDocumentMoniker": "KycManagement\\DTO\\KycListDto.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DTO\\KycListDto.cs",
+              "RelativeToolTip": "KycManagement\\DTO\\KycListDto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAkwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:15:49.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Site.css",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Content\\Site.css",
+              "RelativeDocumentMoniker": "KycManagement\\Content\\Site.css",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Content\\Site.css",
+              "RelativeToolTip": "KycManagement\\Content\\Site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-05T11:41:50.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KycController.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\KycController.cs",
+              "RelativeDocumentMoniker": "KycManagement\\Controllers\\KycController.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\KycController.cs",
+              "RelativeToolTip": "KycManagement\\Controllers\\KycController.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAkwLwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:34:53.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "KycManagement\\Controllers\\UserController.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\UserController.cs",
+              "RelativeToolTip": "KycManagement\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:29:59.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "KycApiService.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\ApiClient\\KycApiService.cs",
+              "RelativeDocumentMoniker": "KycManagement\\ApiClient\\KycApiService.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\ApiClient\\KycApiService.cs",
+              "RelativeToolTip": "KycManagement\\ApiClient\\KycApiService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:30:47.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "KycManagement\\Controllers\\AdminController.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "KycManagement\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:33:33.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminLoginDto.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DTO\\AdminLoginDto.cs",
+              "RelativeDocumentMoniker": "KycManagement\\DTO\\AdminLoginDto.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DTO\\AdminLoginDto.cs",
+              "RelativeToolTip": "KycManagement\\DTO\\AdminLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:16:34.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApiHttpClient.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\ApiClient\\ApiHttpClient.cs",
+              "RelativeDocumentMoniker": "KycManagement\\ApiClient\\ApiHttpClient.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\ApiClient\\ApiHttpClient.cs",
+              "RelativeToolTip": "KycManagement\\ApiClient\\ApiHttpClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:29:54.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminApiService.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\ApiClient\\AdminApiService.cs",
+              "RelativeDocumentMoniker": "KycManagement\\ApiClient\\AdminApiService.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\ApiClient\\AdminApiService.cs",
+              "RelativeToolTip": "KycManagement\\ApiClient\\AdminApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:31:43.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserOnlyAttribute.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Filters\\UserOnlyAttribute.cs",
+              "RelativeDocumentMoniker": "KycManagement\\Filters\\UserOnlyAttribute.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Filters\\UserOnlyAttribute.cs",
+              "RelativeToolTip": "KycManagement\\Filters\\UserOnlyAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:36:54.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserRegisterDto.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DTO\\UserRegisterDto.cs",
+              "RelativeDocumentMoniker": "KycManagement\\DTO\\UserRegisterDto.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DTO\\UserRegisterDto.cs",
+              "RelativeToolTip": "KycManagement\\DTO\\UserRegisterDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:22:32.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminOnlyAttribute.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Filters\\AdminOnlyAttribute.cs",
+              "RelativeDocumentMoniker": "KycManagement\\Filters\\AdminOnlyAttribute.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Filters\\AdminOnlyAttribute.cs",
+              "RelativeToolTip": "KycManagement\\Filters\\AdminOnlyAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:32:33.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NoCacheAttribute.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Filters\\NoCacheAttribute.cs",
+              "RelativeDocumentMoniker": "KycManagement\\Filters\\NoCacheAttribute.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Filters\\NoCacheAttribute.cs",
+              "RelativeToolTip": "KycManagement\\Filters\\NoCacheAttribute.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T07:24:43.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminDal.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DAL\\AdminDal.cs",
+              "RelativeDocumentMoniker": "KycManagement\\DAL\\AdminDal.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DAL\\AdminDal.cs",
+              "RelativeToolTip": "KycManagement\\DAL\\AdminDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:19:11.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Db.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DAL\\Db.cs",
+              "RelativeDocumentMoniker": "KycManagement\\DAL\\Db.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DAL\\Db.cs",
+              "RelativeToolTip": "KycManagement\\DAL\\Db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:17:20.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserLoginDto.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DTO\\UserLoginDto.cs",
+              "RelativeDocumentMoniker": "KycManagement\\DTO\\UserLoginDto.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\DTO\\UserLoginDto.cs",
+              "RelativeToolTip": "KycManagement\\DTO\\UserLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:23:22.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "KycManagement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "KycManagement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T08:43:04.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "KycManagement\\App_Start\\RouteConfig.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "KycManagement\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:37:19.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Site-kyc.css",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Content\\Site-kyc.css",
+              "RelativeDocumentMoniker": "KycManagement\\Content\\Site-kyc.css",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Content\\Site-kyc.css",
+              "RelativeToolTip": "KycManagement\\Content\\Site-kyc.css",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-04T08:40:43.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "KycManagement\\App_Start\\FilterConfig.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "KycManagement\\App_Start\\FilterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T07:25:16.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "KycManagement\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "KycManagement\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:22:54.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "KycManagement\\App_Start\\BundleConfig.cs",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "KycManagement\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T04:43:18.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\User\\Register.cshtml",
+              "RelativeDocumentMoniker": "KycManagement\\Views\\User\\Register.cshtml",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\User\\Register.cshtml",
+              "RelativeToolTip": "KycManagement\\Views\\User\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T09:31:31.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\Admin\\Login.cshtml",
+              "RelativeDocumentMoniker": "KycManagement\\Views\\Admin\\Login.cshtml",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\Admin\\Login.cshtml",
+              "RelativeToolTip": "KycManagement\\Views\\Admin\\Login.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T05:35:39.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\User\\Login.cshtml",
+              "RelativeDocumentMoniker": "KycManagement\\Views\\User\\Login.cshtml",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Views\\User\\Login.cshtml",
+              "RelativeToolTip": "KycManagement\\Views\\User\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T09:30:58.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Web.config",
+              "DocumentMoniker": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Web.config",
+              "RelativeDocumentMoniker": "KycManagement\\Web.config",
+              "ToolTip": "G:\\.NET\\Project\\KycManagement\\KycManagement\\Web.config",
+              "RelativeToolTip": "KycManagement\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-04T05:09:10.147Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
